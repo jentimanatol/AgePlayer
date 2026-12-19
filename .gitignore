@@ -1,0 +1,55 @@
+# Dependencies and local test output
+node_modules/
+coverage/
+test-results/
+playwright-report/
+*.log
+*.tmp
+*.zip
+
+# Keep private files outside the repository, including encrypted copies.
+private/
+media/
+recordings/
+fixtures/
+*.[aA][gG][eE]
+*.[aA][gG][eE].*
+*.[aA][sS][cC]
+*.[mM][pP]4
+*.[mM]4[vV]
+*.[mM][kK][vV]
+*.[mM][oO][vV]
+*.[wW][eE][bB][mM]
+*.[aA][vV][iI]
+*.[oO][gG][vV]
+*.[mM][pP]3
+*.[wW][aA][vV]
+*.[mM]4[aA]
+
+# Credentials, local configuration and private keys
+.env
+.env.*
+.npmrc
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+*.agekey
+age-keys.txt
+keys.txt
+identity.txt
+identities.txt
+passphrase*.txt
+password*.txt
+secrets.*
+id_rsa*
+id_ed25519*
+
+# Local editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
